@@ -1,3 +1,7 @@
+## General workflow:
+
+Create branch, edit branch, commit, push, submit pull request from your branch to master branch.
+
 # Links
 
 ## General links
