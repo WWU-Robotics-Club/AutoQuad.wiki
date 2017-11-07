@@ -1,0 +1,41 @@
+# Links
+
+## General links
+
+Python 3 tutorial: https://docs.python.org/3/tutorial/
+
+Style guide: https://www.python.org/dev/peps/pep-0008/
+
+## Image recognition links
+
+Color blob detection: https://www.pyimagesearch.com/2015/09/14/ball-tracking-with-opencv/
+
+Accessing pi camera from OpenCV: https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/
+
+## Mavlink and controlling pixhawk links
+
+Pixhawk external position estimation such as by cameras: https://dev.px4.io/en/ros/external_position_estimation.html
+
+Offboard control of Pixhawk: https://dev.px4.io/en/ros/offboard_control.html
+
+Mavlink command info: http://ardupilot.org/dev/docs/mavlink-commands.html
+
+Mavlink for dummies: http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf
+
+Communicating with Raspberry Pi via MAVLink: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+
+Mavlink step by step tutorial: https://discuss.ardupilot.org/t/mavlink-step-by-step/9629
+
+# Installation
+
+Various guides for installing OpenCV: https://www.pyimagesearch.com/opencv-tutorials-resources-guides/
+
+## Windows installation:
+
+Install Python 3.6.3 from: https://www.python.org/downloads/ Be sure to have it install pip. 
+
+From admin cmd prompt type:
+
+    pip install opencv-contrib-python
+    pip install numpy
+    pip install imutils
