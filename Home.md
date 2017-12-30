@@ -38,6 +38,8 @@ Various guides for installing OpenCV: https://www.pyimagesearch.com/opencv-tutor
 
 Assuming OS is Raspbian Stretch, follow these instructions for installing opencv: https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/
 
+I had to add `-D WITH_OPENEXR=OFF` at the end of the cmake command just before the `..` to avoid an error about an undefined reference to something in the `Imf` namespace.
+
 And this for mavlink libraries: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
 
 ## Windows installation:
