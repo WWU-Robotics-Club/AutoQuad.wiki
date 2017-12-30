@@ -34,6 +34,12 @@ Mavlink step by step tutorial: https://discuss.ardupilot.org/t/mavlink-step-by-s
 
 Various guides for installing OpenCV: https://www.pyimagesearch.com/opencv-tutorials-resources-guides/
 
+## Raspberry Pi installation:
+
+Assuming OS is Raspbian Stretch, follow these instructions for installing opencv: https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/
+
+And this for mavlink libraries: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+
 ## Windows installation:
 
 Install Python 3.6.3 from: https://www.python.org/downloads/ Be sure to have it install pip. 
