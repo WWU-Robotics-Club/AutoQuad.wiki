@@ -40,14 +40,18 @@ Assuming OS is Raspbian Stretch, follow these instructions for installing opencv
 
 I had to add `-D WITH_OPENEXR=OFF` at the end of the cmake command just before the `..` to avoid an error about an undefined reference to something in the `Imf` namespace.
 
-And this for mavlink libraries: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+Mavlink libraries (probably not needed if using dronekit): http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+
+Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
 
 ## Windows installation:
 
 Install Python 3.6.3 from: https://www.python.org/downloads/ Be sure to have it install pip. 
 
-From admin cmd prompt type:
+OpenCV: From admin cmd prompt type:
 
     pip install opencv-contrib-python
     pip install numpy
     pip install imutils
+
+Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
