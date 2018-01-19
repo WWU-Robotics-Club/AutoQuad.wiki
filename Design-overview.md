@@ -1,7 +1,3 @@
-
-2. Another item
-* Unordered sub-list. 
-
 1. measure distance
 
 * to ground (with camera+trig?) (need to know field of view of the camera)
