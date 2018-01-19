@@ -14,3 +14,21 @@
 
 4. identify frying pan
 * read an image in (different visual conditions)
+
+
+
+# Objects
+======
+### camera
+###### get
+* 2D vector direction to travel (ie. from frying pan to center of view
+* distance to ground (using trig and known ground distances)
+ 
+### drone (Drone API object)
+###### get
+* attitude
+* velocity
+* gps
+###### set
+* ? movement controls
+
