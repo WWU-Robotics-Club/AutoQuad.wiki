@@ -19,12 +19,14 @@
 
 # Objects
 
-### camera
+### Camera
 ###### get
-* 2D vector direction to travel (ie. from frying pan to center of view
+* 2D vector of frying pan to or from center of camera field of view
 * distance to ground (using trig and known ground distances)
+AND/OR
+* 3D position vector of drone with frying pan as the origin
  
-### drone (Drone API object)
+### Drone (Drone API object)
 ###### get
 * attitude
 * velocity
@@ -32,3 +34,11 @@
 ###### set
 * ? movement controls
 
+## Main
+###### has-a
+* Camera
+* Drone
+
+###### methods
+* calculate position (using camera data + other sources if possible/necessary)
+* send commands to drone
