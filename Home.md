@@ -55,3 +55,5 @@ OpenCV: From admin cmd prompt type:
     pip install imutils
 
 Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
+
+Might also need `pip install pyserial`
