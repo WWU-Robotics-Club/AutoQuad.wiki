@@ -42,6 +42,8 @@ I had to add `-D WITH_OPENEXR=OFF` at the end of the cmake command just before t
 
 Mavlink libraries (probably not needed if using dronekit): http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
 
+MAVproxy setup: http://diydrones.com/profiles/blogs/idiot-s-guide-to-dronekit-python-a-journey-to-whoz-chillin
+
 Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
 
 ## Windows installation:
