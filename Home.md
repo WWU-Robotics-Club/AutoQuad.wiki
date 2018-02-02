@@ -16,6 +16,8 @@ Color blob detection: https://www.pyimagesearch.com/2015/09/14/ball-tracking-wit
 
 Accessing pi camera from OpenCV: https://www.pyimagesearch.com/2015/03/30/accessing-the-raspberry-pi-camera-with-opencv-and-python/
 
+Some info on opencv and camera calibration available here: https://github.com/goodrobots/vision_landing
+
 ## Mavlink and controlling pixhawk links
 
 Pixhawk external position estimation such as by cameras: https://dev.px4.io/en/ros/external_position_estimation.html
