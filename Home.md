@@ -48,6 +48,11 @@ MAVproxy setup: http://diydrones.com/profiles/blogs/idiot-s-guide-to-dronekit-py
 
 Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
 
+On raspberry pi 3 in /boot/.txt, add
+`gpu_mem=128` to give the gpu more memory to work with,
+`enable_uart=1` to enable the gpio uart,
+`dtoverlay=pi3-disable-bt` to disabled bluetooth. Also required to enable the gpio uart.
+
 ## Windows installation:
 
 Install Python 3.6.3 from: https://www.python.org/downloads/ Be sure to have it install pip. 
