@@ -28,6 +28,8 @@ Mavlink command info: http://ardupilot.org/dev/docs/mavlink-commands.html
 
 Mavlink for dummies: http://api.ning.com/files/i*tFWQTF2R*7Mmw7hksAU-u9IABKNDO9apguOiSOCfvi2znk1tXhur0Bt00jTOldFvob-Sczg3*lDcgChG26QaHZpzEcISM5/MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf
 
+Dronekit basics: http://diydrones.com/profiles/blogs/idiot-s-guide-to-dronekit-python-a-journey-to-whoz-chillin
+
 Communicating with Raspberry Pi via MAVLink: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
 
 Mavlink step by step tutorial: https://discuss.ardupilot.org/t/mavlink-step-by-step/9629
@@ -38,15 +40,13 @@ Various guides for installing OpenCV: https://www.pyimagesearch.com/opencv-tutor
 
 ## Raspberry Pi installation:
 
-Assuming OS is Raspbian Stretch, follow these instructions for installing opencv: https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/
+Assuming OS is Raspbian Stretch, follow these instructions for installing opencv and python: https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/
 
 I had to add `-D WITH_OPENEXR=OFF` at the end of the cmake command just before the `..` to avoid an error about an undefined reference to something in the `Imf` namespace.
 
-Mavlink libraries (probably not needed if using dronekit): http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
+Install dronekit and dronekit sitl: http://python.dronekit.io/guide/quick_start.html#installation
 
-MAVproxy setup: http://diydrones.com/profiles/blogs/idiot-s-guide-to-dronekit-python-a-journey-to-whoz-chillin
-
-Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
+Configure raspberry pi to connect to pixhawk via mavlink: http://ardupilot.org/dev/docs/raspberry-pi-via-mavlink.html
 
 On raspberry pi 3 in /boot/.txt, add
 `gpu_mem=128` to give the gpu more memory to work with,
@@ -55,14 +55,13 @@ On raspberry pi 3 in /boot/.txt, add
 
 ## Windows installation:
 
-Install Python 3.6.3 from: https://www.python.org/downloads/ Be sure to have it install pip. 
+Install Python 2.7.14 from: https://www.python.org/downloads/ Be sure to have it install pip. 
 
-OpenCV: From admin cmd prompt type:
+From admin cmd prompt type:
 
     pip install opencv-contrib-python
     pip install numpy
     pip install imutils
-
-Dronekit: http://python.dronekit.io/guide/quick_start.html#installation
-
-Might also need `pip install pyserial`
+    pip install pyserial
+    pip install dronekit
+    pip install dronekit-sitl
