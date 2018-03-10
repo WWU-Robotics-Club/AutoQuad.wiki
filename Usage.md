@@ -1,4 +1,4 @@
-Connect to the raspberry pi over ssh. Address is pi@raspberrypi.local with a direct ethernet connection.
+Connect to the raspberry pi over ssh. Address is pi@raspberrypi.local with a direct ethernet connection. (You might need to install Bonjour Print Services to handle the DNS lookup)
 
 Run main.py using python
 
